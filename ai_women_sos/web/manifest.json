@@ -1,0 +1,10 @@
+{
+  "name": "AI Emergency SOS",
+  "short_name": "SOS",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F7F8FC",
+  "theme_color": "#5B3FD6",
+  "description": "AI-based emergency SOS demo app for women safety.",
+  "orientation": "portrait-primary"
+}
